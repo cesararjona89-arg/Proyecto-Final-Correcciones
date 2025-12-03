@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verdulería Fresca - Carrito</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🍎Verdulería Fresca🍎</h1>
+      <p>Frutas y verduras frescas a tu hogar</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="carrito.html">Carrito</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <span>🛒 Carrito: <strong id="cart-count">0</strong></span>
+    </nav>
+
+    <main>
+      <!-- CARRITO -->
+      <section id="carrito">
+        <h2>Tu compra de frutas y verduras</h2>
+        <div id="cart-list"></div>
+        <p>Total: $<span id="cart-total">0</span></p>
+        <button onclick="clearCart()">Vaciar Carrito</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        © 2025 Verdulería Fresca | 🌐 Visite nuestra página:
+        <a href="https://www.verduleriafresca.com.ar" target="_blank">
+          www.verduleriafresca.com.ar
+        </a>
+      </p>
+    </footer>
+
+    <script type="module" src="../js/index.js"></script>
+  </body>
+</html>

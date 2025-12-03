@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Banana",
+    "price": 850,
+    "image": "../img/banana.avif",
+    "description": "Bananas maduras y dulces, fuente de energía natural."
+  },
+  {
+    "id": 2,
+    "title": "Manzana Roja",
+    "price": 1200,
+    "image": "../img/manzana.avif",
+    "description": "Manzanas frescas y crujientes, ideal para postres."
+  },
+  {
+    "id": 3,
+    "title": "Naranja",
+    "price": 700,
+    "image": "../img/naranja.avif",
+    "description": "Naranjas jugosas, ricas en vitamina C."
+  },
+  {
+    "id": 4,
+    "title": "Pera",
+    "price": 1100,
+    "image": "../img/pera.avif",
+    "description": "Peras dulces y suaves, perfectas para ensaladas."
+  },
+  {
+    "id": 5,
+    "title": "Cereza",
+    "price": 2500,
+    "image": "../img/cereza.avif",
+    "description": "Cerezas frescas y brillantes, sabor intenso."
+  },
+  {
+    "id": 6,
+    "title": "Frutilla",
+    "price": 1800,
+    "image": "../img/frutilla.avif",
+    "description": "Frutillas rojas y dulces, ideales para postres."
+  },
+  {
+    "id": 7,
+    "title": "Durazno",
+    "price": 1300,
+    "image": "../img/durazno.avif",
+    "description": "Duraznos jugosos y aromáticos."
+  },
+  {
+    "id": 8,
+    "title": "Melón",
+    "price": 2200,
+    "image": "../img/melon.avif",
+    "description": "Melón dulce y refrescante, perfecto para el verano."
+  },
+  {
+    "id": 9,
+    "title": "Sandía",
+    "price": 2800,
+    "image": "../img/sandia.avif",
+    "description": "Sandía jugosa y refrescante, baja en calorías."
+  },
+  {
+    "id": 10,
+    "title": "Mango",
+    "price": 1900,
+    "image": "../img/mango.avif",
+    "description": "Mango tropical dulce, rico en vitaminas A y C."
+  }
+]
